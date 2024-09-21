@@ -1,6 +1,6 @@
-Pour les exercices, il vous sera demandé d’utiliser le module `pyflix.datasource`. Celui-ci est conçu pour être utilisé dans différentes formations (avec des niveau de compétences différents) et si nécessaire, pour vous donner un peu plus de challenge sur les données à traiter.
+Pour les exercices, il vous sera demandé d’utiliser le module `pyflix.datasource`. Celui-ci est conçu pour être utilisé dans différentes formations (avec des niveaux de compétences différents) et si nécessaire, pour vous donner un peu plus de challenge sur les données à traiter.
 
-Pour cela, ce module peut est paramétrable. Après son import, vous pouvez faire appel à la fonction `datasource.set_level(level)` qui définira le niveau du module.
+Pour cela, ce module peut être pramétré. Après son import, vous pouvez faire appel à la fonction `datasource.set_level(level)` qui définira le niveau du module.
 
 Le paramètre attendu est une instance de `datasource.Level` qui est un enum. Les valeurs possibles sont :
 - `Level.NOOBS` pour un usage débutant.
